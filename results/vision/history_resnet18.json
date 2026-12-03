@@ -1,0 +1,163 @@
+{
+  "arch": "resnet18",
+  "best_val_acc": 0.9806451612903225,
+  "train_seconds": 1010.9669888019562,
+  "env": {
+    "python": "3.14.4",
+    "torch": "2.15.0+cpu",
+    "os": "Windows-11-10.0.26200-SP0",
+    "device": "cpu",
+    "colab": false,
+    "cpu": "AMD64 Family 25 Model 124 Stepping 0, AuthenticAMD"
+  },
+  "args": {
+    "arch": "resnet18",
+    "epochs_head": 5,
+    "epochs_ft": 10,
+    "lr_head": 0.001,
+    "lr_ft": 0.0001,
+    "batch_size": 32,
+    "img_size": 224,
+    "workers": 2,
+    "no_pretrained": false,
+    "device": null,
+    "seed": 42
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "phase": "cabeza",
+      "train_loss": 2.2829205979889724,
+      "train_acc": 0.14812239221140472,
+      "val_loss": 2.0199390426758796,
+      "val_acc": 0.38064516129032255,
+      "seconds": 58.59231233596802
+    },
+    {
+      "epoch": 2,
+      "phase": "cabeza",
+      "train_loss": 1.769079283315051,
+      "train_acc": 0.5180806675938804,
+      "val_loss": 1.6275243359227334,
+      "val_acc": 0.567741935483871,
+      "seconds": 57.49727511405945
+    },
+    {
+      "epoch": 3,
+      "phase": "cabeza",
+      "train_loss": 1.5075991634533368,
+      "train_acc": 0.6738525730180807,
+      "val_loss": 1.5039688756389002,
+      "val_acc": 0.6774193548387096,
+      "seconds": 57.432708978652954
+    },
+    {
+      "epoch": 4,
+      "phase": "cabeza",
+      "train_loss": 1.3994413841417337,
+      "train_acc": 0.6995827538247567,
+      "val_loss": 1.4685661954264486,
+      "val_acc": 0.6096774193548387,
+      "seconds": 58.79424500465393
+    },
+    {
+      "epoch": 5,
+      "phase": "cabeza",
+      "train_loss": 1.367709161177464,
+      "train_acc": 0.7440890125173852,
+      "val_loss": 1.448266472355012,
+      "val_acc": 0.6387096774193548,
+      "seconds": 58.94429135322571
+    },
+    {
+      "epoch": 6,
+      "phase": "ajuste_fino",
+      "train_loss": 1.5261338093682024,
+      "train_acc": 0.5333796940194715,
+      "val_loss": 1.1819469713395643,
+      "val_acc": 0.7451612903225806,
+      "seconds": 72.27784419059753
+    },
+    {
+      "epoch": 7,
+      "phase": "ajuste_fino",
+      "train_loss": 0.9407888734622526,
+      "train_acc": 0.868567454798331,
+      "val_loss": 0.7988463555612871,
+      "val_acc": 0.9290322580645162,
+      "seconds": 70.09113550186157
+    },
+    {
+      "epoch": 8,
+      "phase": "ajuste_fino",
+      "train_loss": 0.7620827597106117,
+      "train_acc": 0.9381084840055632,
+      "val_loss": 0.7169466172495196,
+      "val_acc": 0.9580645161290322,
+      "seconds": 71.01774907112122
+    },
+    {
+      "epoch": 9,
+      "phase": "ajuste_fino",
+      "train_loss": 0.6765352095450081,
+      "train_acc": 0.972183588317107,
+      "val_loss": 0.6740000405619221,
+      "val_acc": 0.9709677419354839,
+      "seconds": 72.8367612361908
+    },
+    {
+      "epoch": 10,
+      "phase": "ajuste_fino",
+      "train_loss": 0.6503847086379856,
+      "train_acc": 0.9798331015299027,
+      "val_loss": 0.6595649042437154,
+      "val_acc": 0.964516129032258,
+      "seconds": 73.2751693725586
+    },
+    {
+      "epoch": 11,
+      "phase": "ajuste_fino",
+      "train_loss": 0.6190718194373958,
+      "train_acc": 0.9902642559109874,
+      "val_loss": 0.6314189441742436,
+      "val_acc": 0.9774193548387097,
+      "seconds": 72.97508311271667
+    },
+    {
+      "epoch": 12,
+      "phase": "ajuste_fino",
+      "train_loss": 0.6177835888922297,
+      "train_acc": 0.9888734353268428,
+      "val_loss": 0.6280453220490486,
+      "val_acc": 0.9806451612903225,
+      "seconds": 72.98312163352966
+    },
+    {
+      "epoch": 13,
+      "phase": "ajuste_fino",
+      "train_loss": 0.6002590818763277,
+      "train_acc": 0.9909596662030598,
+      "val_loss": 0.6238344134822968,
+      "val_acc": 0.9774193548387097,
+      "seconds": 71.96823930740356
+    },
+    {
+      "epoch": 14,
+      "phase": "ajuste_fino",
+      "train_loss": 0.5908420456467153,
+      "train_acc": 0.9944367176634215,
+      "val_loss": 0.62198670294977,
+      "val_acc": 0.9774193548387097,
+      "seconds": 71.30392503738403
+    },
+    {
+      "epoch": 15,
+      "phase": "ajuste_fino",
+      "train_loss": 0.5924289576367311,
+      "train_acc": 0.9937413073713491,
+      "val_loss": 0.623098353416689,
+      "val_acc": 0.9774193548387097,
+      "seconds": 70.37008595466614
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+modelo,n_train,aumento,mejor_epoca,val_loss,WER,CER,exactitud_enunciado,lat_media_ms_cpu,lat_max_ms_cpu,RTF_cpu,params_M
+ctc,2000,True,28,0.1277,0.0614,0.0305,0.8600,21.8049,34.5282,0.0142,1.8889
+ctc_n100,100,True,57,2.1349,1.0000,0.7383,0.0000,18.8383,34.3382,0.0122,1.8889

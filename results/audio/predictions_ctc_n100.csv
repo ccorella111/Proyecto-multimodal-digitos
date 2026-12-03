@@ -1,0 +1,301 @@
+file,text,speaker,n_words,duration_s,hyp,correct,cer
+val/val_00000.wav,zero two seven seven,yweweler,4,2.257,fe o s se,False,0.6
+val/val_00001.wav,eight five one six,jackson,4,2.681,f se oe se,False,0.6111111111111112
+val/val_00002.wav,four,lucas,1,0.559,s,False,1.0
+val/val_00003.wav,four,nicolas,1,0.81,fe,False,0.75
+val/val_00004.wav,four,theo,1,0.511,s,False,1.0
+val/val_00005.wav,five nine zero eight,theo,4,2.187,fe fe se se,False,0.65
+val/val_00006.wav,five nine,george,2,1.548,f e,False,0.6666666666666666
+val/val_00007.wav,nine six one,theo,3,1.721,fe s e,False,0.5833333333333334
+val/val_00008.wav,eight,nicolas,1,0.453,s,False,1.0
+val/val_00009.wav,five five seven,nicolas,3,1.894,fe e oe,False,0.6
+val/val_00010.wav,nine eight two,jackson,3,2.064,fe se se,False,0.7857142857142857
+val/val_00011.wav,six nine zero,george,3,1.88,fe s se,False,0.7692307692307693
+val/val_00012.wav,four two seven,nicolas,3,1.91,f s se,False,0.6428571428571429
+val/val_00013.wav,eight one four,jackson,3,2.043,f e oe,False,0.7142857142857143
+val/val_00014.wav,six,george,1,0.722,se,False,0.6666666666666666
+val/val_00015.wav,three zero,george,2,1.827,f fe,False,0.8
+val/val_00016.wav,five seven nine four,nicolas,4,2.044,fe se oe se,False,0.6
+val/val_00017.wav,seven nine,theo,2,1.129,fe se,False,0.7
+val/val_00018.wav,six,theo,1,0.852,se,False,0.6666666666666666
+val/val_00019.wav,seven,lucas,1,0.53,s,False,0.8
+val/val_00020.wav,zero five,theo,2,1.215,f e,False,0.7777777777777778
+val/val_00021.wav,seven nine seven,george,3,2.323,f se se,False,0.6875
+val/val_00022.wav,zero nine one eight,lucas,4,2.465,fe o e,False,0.7368421052631579
+val/val_00023.wav,eight nine one one,george,4,2.974,fe s oe e,False,0.6666666666666666
+val/val_00024.wav,one,jackson,1,0.904,fe,False,0.6666666666666666
+val/val_00025.wav,four two,yweweler,2,1.223,fe,False,0.875
+val/val_00026.wav,five three five zero,nicolas,4,2.194,fe s se se,False,0.65
+val/val_00027.wav,six nine,yweweler,2,1.022,f e,False,0.75
+val/val_00028.wav,nine seven one,theo,3,1.53,f se,False,0.7857142857142857
+val/val_00029.wav,seven one,lucas,2,1.156,f e,False,0.7777777777777778
+val/val_00030.wav,seven,nicolas,1,0.936,fe,False,0.8
+val/val_00031.wav,four zero three four,lucas,4,2.666,f fe s se,False,0.75
+val/val_00032.wav,six nine,george,2,1.409,f se,False,0.75
+val/val_00033.wav,four zero five,yweweler,3,1.929,f se se,False,0.6428571428571429
+val/val_00034.wav,three seven three,jackson,3,2.04,f se se,False,0.7058823529411765
+val/val_00035.wav,five nine zero,jackson,3,2.635,fe se se,False,0.5714285714285714
+val/val_00036.wav,four seven five nine,yweweler,4,2.233,f e s se,False,0.7
+val/val_00037.wav,six,george,1,0.76,fe,False,1.0
+val/val_00038.wav,two nine four four,yweweler,4,2.472,f se o fe,False,0.6666666666666666
+val/val_00039.wav,six six three nine,george,4,3.067,fe f o oe,False,0.7777777777777778
+val/val_00040.wav,nine eight,lucas,2,1.223,f e,False,0.8
+val/val_00041.wav,three,jackson,1,0.934,fe,False,0.8
+val/val_00042.wav,seven four,jackson,2,1.123,se se,False,0.7
+val/val_00043.wav,four,jackson,1,0.672,se,False,1.0
+val/val_00044.wav,one,jackson,1,0.718,se,False,0.6666666666666666
+val/val_00045.wav,three five nine two,yweweler,4,2.259,s f e,False,0.7894736842105263
+val/val_00046.wav,nine five six,jackson,3,1.783,f s se,False,0.7692307692307693
+val/val_00047.wav,five eight zero,theo,3,1.612,se s se,False,0.7333333333333333
+val/val_00048.wav,two,george,1,0.685,fe,False,1.0
+val/val_00049.wav,three seven seven one,lucas,4,2.188,fe o s fe,False,0.7142857142857143
+val/val_00050.wav,four zero seven two,george,4,2.875,fe se se,False,0.6842105263157895
+val/val_00051.wav,two,jackson,1,1.016,fe,False,1.0
+val/val_00052.wav,three zero two eight,lucas,4,2.494,fe se s e,False,0.7
+val/val_00053.wav,four,yweweler,1,0.659,s,False,1.0
+val/val_00054.wav,five three one,nicolas,3,1.727,f e oe,False,0.5714285714285714
+val/val_00055.wav,five two,jackson,2,1.22,s e,False,0.875
+val/val_00056.wav,six zero,yweweler,2,0.999,se,False,0.75
+val/val_00057.wav,three zero seven,jackson,3,2.077,fe se se,False,0.625
+val/val_00058.wav,one four zero,lucas,3,2.012,fe se,False,0.7692307692307693
+val/val_00059.wav,eight one one,nicolas,3,1.465,fe e,False,0.7692307692307693
+val/val_00060.wav,two one,yweweler,2,0.755,s e,False,0.7142857142857143
+val/val_00061.wav,zero,lucas,1,0.881,fe,False,0.75
+val/val_00062.wav,two zero zero,george,3,2.04,fe s e,False,0.7692307692307693
+val/val_00063.wav,nine six five,george,3,2.359,fe s se,False,0.6153846153846154
+val/val_00064.wav,seven,nicolas,1,0.768,se,False,0.6
+val/val_00065.wav,six two seven nine,george,4,2.904,f e fe,False,0.7777777777777778
+val/val_00066.wav,five,george,1,0.755,se,False,0.75
+val/val_00067.wav,seven three,lucas,2,1.35,fe fe,False,0.7272727272727273
+val/val_00068.wav,eight nine seven two,nicolas,4,2.347,f se se se,False,0.7
+val/val_00069.wav,zero zero seven,george,3,2.24,fe e se,False,0.6
+val/val_00070.wav,six three,jackson,2,1.793,f se,False,0.7777777777777778
+val/val_00071.wav,zero,lucas,1,0.691,se,False,0.75
+val/val_00072.wav,zero one,theo,2,1.062,s e,False,0.75
+val/val_00073.wav,six zero three,lucas,3,2.186,f se e,False,0.7142857142857143
+val/val_00074.wav,two,jackson,1,0.704,se,False,1.0
+val/val_00075.wav,six nine five nine,theo,4,2.51,fe e o se,False,0.7222222222222222
+val/val_00076.wav,zero,jackson,1,0.935,fe,False,0.75
+val/val_00077.wav,zero eight nine,yweweler,3,1.792,f e,False,0.8666666666666667
+val/val_00078.wav,three,theo,1,0.595,fe,False,0.8
+val/val_00079.wav,two two,nicolas,2,1.25,f se,False,0.8571428571428571
+val/val_00080.wav,six one seven,lucas,3,1.903,f o se,False,0.6153846153846154
+val/val_00081.wav,three,nicolas,1,0.368,s,False,1.0
+val/val_00082.wav,nine nine,lucas,2,1.53,f e,False,0.7777777777777778
+val/val_00083.wav,one nine,nicolas,2,1.333,f e,False,0.75
+val/val_00084.wav,six five six three,yweweler,4,1.667,f e s e,False,0.6666666666666666
+val/val_00085.wav,zero zero,nicolas,2,1.499,f se,False,0.7777777777777778
+val/val_00086.wav,nine nine zero five,george,4,2.896,fe se e,False,0.7368421052631579
+val/val_00087.wav,two,nicolas,1,0.801,fe,False,1.0
+val/val_00088.wav,seven five seven eight,lucas,4,2.515,fe fe e,False,0.7272727272727273
+val/val_00089.wav,two eight three,george,3,2.302,fe se fe,False,0.8
+val/val_00090.wav,two eight zero,yweweler,3,1.73,f e,False,0.8571428571428571
+val/val_00091.wav,zero two six three,lucas,4,2.886,fe se fe,False,0.7222222222222222
+val/val_00092.wav,three,theo,1,0.536,s,False,1.0
+val/val_00093.wav,two,theo,1,0.352,s,False,1.0
+val/val_00094.wav,five,nicolas,1,0.822,fe,False,0.5
+val/val_00095.wav,nine four nine,jackson,3,2.138,fe se,False,0.7857142857142857
+val/val_00096.wav,nine five two,lucas,3,2.727,f se se,False,0.7692307692307693
+val/val_00097.wav,nine four zero nine,george,4,2.603,fe s s se,False,0.7368421052631579
+val/val_00098.wav,two zero eight,lucas,3,1.785,f e,False,0.8571428571428571
+val/val_00099.wav,four five six,nicolas,3,1.544,f e e,False,0.6923076923076923
+val/val_00100.wav,zero,george,1,1.015,fe,False,0.75
+val/val_00101.wav,three nine two three,jackson,4,2.679,f fe s fe,False,0.75
+val/val_00102.wav,four seven,jackson,2,1.175,f e,False,0.7
+val/val_00103.wav,four eight,yweweler,2,0.991,s e,False,0.8
+val/val_00104.wav,six seven,nicolas,2,1.132,fe,False,0.8888888888888888
+val/val_00105.wav,five five,nicolas,2,1.175,fe,False,0.7777777777777778
+val/val_00106.wav,zero eight,nicolas,2,1.115,s e,False,0.8
+val/val_00107.wav,zero,lucas,1,1.009,fe,False,0.75
+val/val_00108.wav,six zero,george,2,1.749,f fe,False,0.75
+val/val_00109.wav,four seven zero,lucas,3,1.811,fe se se,False,0.6
+val/val_00110.wav,five four,nicolas,2,1.142,f e,False,0.7777777777777778
+val/val_00111.wav,three seven zero,yweweler,3,1.609,fe se e,False,0.625
+val/val_00112.wav,eight four zero five,yweweler,4,2.225,s e s oe,False,0.8
+val/val_00113.wav,three seven four one,nicolas,4,2.085,fe se s se,False,0.65
+val/val_00114.wav,two five one seven,theo,4,2.26,t oe fe se,False,0.5555555555555556
+val/val_00115.wav,three,lucas,1,0.909,fe,False,0.8
+val/val_00116.wav,six four three,yweweler,3,1.495,f e,False,0.7857142857142857
+val/val_00117.wav,five,jackson,1,0.683,se,False,0.75
+val/val_00118.wav,four seven one nine,jackson,4,3.002,f s fe oe,False,0.631578947368421
+val/val_00119.wav,six five four,lucas,3,1.523,f o e,False,0.7692307692307693
+val/val_00120.wav,two four six five,yweweler,4,1.922,f s se,False,0.7058823529411765
+val/val_00121.wav,zero one,theo,2,1.101,s e,False,0.75
+val/val_00122.wav,eight,lucas,1,0.739,fe,False,1.0
+val/val_00123.wav,six zero,george,2,1.712,f se,False,0.75
+val/val_00124.wav,four eight,theo,2,1.209,fe,False,0.8
+val/val_00125.wav,nine,yweweler,1,0.735,se,False,0.75
+val/val_00126.wav,three,yweweler,1,0.674,f,False,1.0
+val/val_00127.wav,zero eight one three,lucas,4,3.052,f s e,False,0.85
+val/val_00128.wav,zero five,jackson,2,1.639,fe se,False,0.6666666666666666
+val/val_00129.wav,nine nine,george,2,1.36,f oe,False,0.7777777777777778
+val/val_00130.wav,five seven zero four,theo,4,2.292,fe s se oe,False,0.6
+val/val_00131.wav,nine two four,jackson,3,2.209,f se se,False,0.8461538461538461
+val/val_00132.wav,seven zero five one,jackson,4,2.678,fe e e,False,0.7368421052631579
+val/val_00133.wav,nine seven,jackson,2,1.496,fe oe,False,0.7
+val/val_00134.wav,nine nine,lucas,2,1.444,f e,False,0.7777777777777778
+val/val_00135.wav,three,theo,1,0.553,s,False,1.0
+val/val_00136.wav,five six,yweweler,2,0.996,f e,False,0.75
+val/val_00137.wav,two,nicolas,1,0.686,f,False,1.0
+val/val_00138.wav,seven one five,yweweler,3,1.918,f oe,False,0.7857142857142857
+val/val_00139.wav,five,george,1,0.784,se,False,0.75
+val/val_00140.wav,one,george,1,1.005,fe,False,0.6666666666666666
+val/val_00141.wav,two six,yweweler,2,0.925,f oe,False,0.8571428571428571
+val/val_00142.wav,zero one,lucas,2,1.547,f e,False,0.75
+val/val_00143.wav,one seven seven five,yweweler,4,2.137,fe o se fe,False,0.6
+val/val_00144.wav,two nine one,jackson,3,2.409,fe o fe,False,0.75
+val/val_00145.wav,zero six six,yweweler,3,1.198,f,False,1.0
+val/val_00146.wav,eight five three five,jackson,4,2.619,f fe e oe,False,0.6666666666666666
+val/val_00147.wav,five three,nicolas,2,1.281,f e,False,0.7
+val/val_00148.wav,two four,yweweler,2,1.437,f e,False,0.875
+val/val_00149.wav,seven nine one,theo,3,1.637,fe s e,False,0.7142857142857143
+val/val_00150.wav,five,george,1,0.875,fe,False,0.5
+val/val_00151.wav,nine five eight,theo,3,1.677,fe s se,False,0.8
+val/val_00152.wav,nine nine,theo,2,1.491,f oe,False,0.7777777777777778
+val/val_00153.wav,nine,lucas,1,0.75,se,False,0.75
+val/val_00154.wav,three three,nicolas,2,0.918,s e,False,0.8181818181818182
+val/val_00155.wav,five nine one,george,3,2.355,fe oe fe,False,0.5384615384615384
+val/val_00156.wav,nine one,george,2,1.399,s fe,False,0.75
+val/val_00157.wav,three nine,theo,2,1.254,f e,False,0.8
+val/val_00158.wav,eight four five,nicolas,3,1.924,fe o e,False,0.7333333333333333
+val/val_00159.wav,six three four,theo,3,1.522,se s e,False,0.7857142857142857
+val/val_00160.wav,nine two,lucas,2,1.548,f e,False,0.875
+val/val_00161.wav,eight one two nine,nicolas,4,2.205,f se se se,False,0.7222222222222222
+val/val_00162.wav,four nine two,theo,3,1.563,f se,False,0.7692307692307693
+val/val_00163.wav,eight nine seven two,nicolas,4,2.043,fe oe oe se,False,0.75
+val/val_00164.wav,six five nine,lucas,3,1.763,f e oe,False,0.6923076923076923
+val/val_00165.wav,nine one one,jackson,3,2.551,fe f e,False,0.6666666666666666
+val/val_00166.wav,six five eight,lucas,3,1.808,f f oe,False,0.7857142857142857
+val/val_00167.wav,three nine,george,2,1.441,f e,False,0.8
+val/val_00168.wav,nine seven eight six,nicolas,4,2.421,fe e e se,False,0.65
+val/val_00169.wav,eight five,theo,2,1.0,f e,False,0.8
+val/val_00170.wav,six one,jackson,2,1.534,f fe,False,0.7142857142857143
+val/val_00171.wav,four five five,theo,3,1.63,f e,False,0.7857142857142857
+val/val_00172.wav,seven two two,yweweler,3,1.609,f e e,False,0.8461538461538461
+val/val_00173.wav,zero seven zero,jackson,3,2.236,f e se,False,0.7333333333333333
+val/val_00174.wav,zero five,jackson,2,1.441,fe se,False,0.6666666666666666
+val/val_00175.wav,seven,nicolas,1,0.816,fe,False,0.8
+val/val_00176.wav,one three,yweweler,2,1.21,fe oe,False,0.6666666666666666
+val/val_00177.wav,six two four,nicolas,3,1.358,f e,False,0.9166666666666666
+val/val_00178.wav,eight eight seven one,george,4,3.041,fe s oe,False,0.7142857142857143
+val/val_00179.wav,zero,theo,1,0.856,fe,False,0.75
+val/val_00180.wav,five,george,1,0.764,fe,False,0.5
+val/val_00181.wav,one zero,jackson,2,1.475,fe se,False,0.625
+val/val_00182.wav,two,nicolas,1,0.681,se,False,1.0
+val/val_00183.wav,five eight four,yweweler,3,1.525,f s e,False,0.8
+val/val_00184.wav,one one two,george,3,2.239,f fe fe,False,0.7272727272727273
+val/val_00185.wav,seven four zero,jackson,3,2.202,fe se se,False,0.7333333333333333
+val/val_00186.wav,zero four two,yweweler,3,1.608,f e se,False,0.8461538461538461
+val/val_00187.wav,three seven seven,lucas,3,1.67,fe oe se,False,0.6470588235294118
+val/val_00188.wav,three two two,yweweler,3,1.583,fe s e,False,0.7692307692307693
+val/val_00189.wav,two six zero,theo,3,2.03,fe s se,False,0.6666666666666666
+val/val_00190.wav,five nine,jackson,2,1.675,f se,False,0.6666666666666666
+val/val_00191.wav,eight,lucas,1,0.758,fe,False,1.0
+val/val_00192.wav,five nine three,theo,3,1.555,f se se,False,0.6666666666666666
+val/val_00193.wav,four one,lucas,2,0.855,se,False,0.875
+val/val_00194.wav,one nine one,jackson,3,2.183,fe se fe,False,0.5833333333333334
+val/val_00195.wav,five nine one,yweweler,3,1.549,fe se se,False,0.5384615384615384
+val/val_00196.wav,seven nine three five,george,4,3.185,f e s e,False,0.7619047619047619
+val/val_00197.wav,zero,george,1,0.955,fe,False,0.75
+val/val_00198.wav,eight,theo,1,0.727,se,False,1.0
+val/val_00199.wav,three,jackson,1,0.987,fe,False,0.8
+val/val_00200.wav,four six,lucas,2,0.931,s e,False,0.875
+val/val_00201.wav,eight seven one,theo,3,1.352,fe s se,False,0.7333333333333333
+val/val_00202.wav,two five nine,theo,3,1.767,f e,False,0.7692307692307693
+val/val_00203.wav,eight four,george,2,1.741,f se,False,0.9
+val/val_00204.wav,nine one,theo,2,1.115,fe,False,0.875
+val/val_00205.wav,eight four four four,nicolas,4,1.95,fe s s se,False,0.85
+val/val_00206.wav,eight two three eight,nicolas,4,1.961,fe s s oe,False,0.8571428571428571
+val/val_00207.wav,two eight six one,yweweler,4,2.034,f fe,False,0.8823529411764706
+val/val_00208.wav,seven four zero,george,3,2.535,fe se se,False,0.7333333333333333
+val/val_00209.wav,three nine four,yweweler,3,1.731,f oe,False,0.8666666666666667
+val/val_00210.wav,two zero three seven,yweweler,4,2.555,f e o e,False,0.75
+val/val_00211.wav,four,lucas,1,0.682,fe,False,0.75
+val/val_00212.wav,four,yweweler,1,0.712,fe,False,0.75
+val/val_00213.wav,six three zero,yweweler,3,1.683,f e,False,0.8571428571428571
+val/val_00214.wav,eight eight two,george,3,2.116,fe s se,False,0.8666666666666667
+val/val_00215.wav,two three zero,yweweler,3,1.594,fe s e,False,0.7857142857142857
+val/val_00216.wav,one four,yweweler,2,1.051,s oe,False,0.75
+val/val_00217.wav,one nine,george,2,1.708,fe oe,False,0.625
+val/val_00218.wav,one nine four,nicolas,3,1.83,f s e,False,0.8461538461538461
+val/val_00219.wav,three one seven,theo,3,1.697,f o e,False,0.7333333333333333
+val/val_00220.wav,eight,nicolas,1,0.711,f,False,1.0
+val/val_00221.wav,one seven,yweweler,2,1.228,f e,False,0.7777777777777778
+val/val_00222.wav,seven six nine three,george,4,3.004,fe fe oe se,False,0.7
+val/val_00223.wav,seven two zero,nicolas,3,1.891,fe se se,False,0.7142857142857143
+val/val_00224.wav,seven nine six zero,lucas,4,2.779,fe fe s se,False,0.631578947368421
+val/val_00225.wav,three three,yweweler,2,1.286,fe oe,False,0.7272727272727273
+val/val_00226.wav,zero two zero three,nicolas,4,2.629,f se e,False,0.7894736842105263
+val/val_00227.wav,seven zero,nicolas,2,1.493,fe se,False,0.7
+val/val_00228.wav,seven two,george,2,1.619,f e,False,0.8888888888888888
+val/val_00229.wav,four,nicolas,1,0.496,s,False,1.0
+val/val_00230.wav,four six,george,2,1.531,fe se,False,0.625
+val/val_00231.wav,one,yweweler,1,0.675,se,False,0.6666666666666666
+val/val_00232.wav,three,lucas,1,0.663,fe,False,0.8
+val/val_00233.wav,three six one,lucas,3,1.883,fe s e,False,0.6153846153846154
+val/val_00234.wav,three nine,jackson,2,1.637,fe se,False,0.7
+val/val_00235.wav,five three,lucas,2,1.271,fe oe,False,0.6
+val/val_00236.wav,four five zero,yweweler,3,1.696,f s e,False,0.7142857142857143
+val/val_00237.wav,three one five,jackson,3,2.221,f f se,False,0.7857142857142857
+val/val_00238.wav,six five four two,nicolas,4,1.943,fe o se oe,False,0.7647058823529411
+val/val_00239.wav,one three two five,nicolas,4,2.057,fe se se oe,False,0.6666666666666666
+val/val_00240.wav,zero,nicolas,1,0.993,fe,False,0.75
+val/val_00241.wav,four,theo,1,0.627,fe,False,0.75
+val/val_00242.wav,eight three,theo,2,0.987,f oe,False,0.8181818181818182
+val/val_00243.wav,five two six one,lucas,4,2.178,fe se se fe,False,0.5625
+val/val_00244.wav,two five five,yweweler,3,1.685,f se,False,0.7692307692307693
+val/val_00245.wav,one eight,yweweler,2,0.904,f e,False,0.7777777777777778
+val/val_00246.wav,three four zero four,yweweler,4,2.267,fe o e e,False,0.7
+val/val_00247.wav,three two seven,jackson,3,2.107,fe se se,False,0.6666666666666666
+val/val_00248.wav,one three,george,2,1.356,fe e,False,0.6666666666666666
+val/val_00249.wav,nine zero seven,theo,3,1.666,f se se,False,0.6666666666666666
+val/val_00250.wav,four,lucas,1,0.63,fe,False,0.75
+val/val_00251.wav,seven,jackson,1,0.885,fe,False,0.8
+val/val_00252.wav,three,nicolas,1,0.553,s,False,1.0
+val/val_00253.wav,three four,jackson,2,1.543,f e,False,0.9
+val/val_00254.wav,five,theo,1,0.726,fe,False,0.5
+val/val_00255.wav,zero nine three,yweweler,3,2.023,f se e,False,0.7333333333333333
+val/val_00256.wav,nine one four,lucas,3,1.767,f e,False,0.8461538461538461
+val/val_00257.wav,two eight zero seven,lucas,4,2.592,fe se se se,False,0.7
+val/val_00258.wav,three six four,lucas,3,1.987,fe se se,False,0.7142857142857143
+val/val_00259.wav,one two,jackson,2,1.356,f se,False,0.8571428571428571
+val/val_00260.wav,three,jackson,1,0.816,se,False,0.8
+val/val_00261.wav,six,george,1,0.841,fe,False,1.0
+val/val_00262.wav,zero,lucas,1,0.983,fe,False,0.75
+val/val_00263.wav,one seven eight three,george,4,2.851,f se e e,False,0.6666666666666666
+val/val_00264.wav,one,jackson,1,0.851,fe,False,0.6666666666666666
+val/val_00265.wav,nine two,george,2,1.383,f se,False,0.875
+val/val_00266.wav,seven,yweweler,1,0.561,se,False,0.6
+val/val_00267.wav,seven,lucas,1,0.792,fe,False,0.8
+val/val_00268.wav,six seven five,lucas,3,1.924,fe oe,False,0.7857142857142857
+val/val_00269.wav,three,george,1,0.817,se,False,0.8
+val/val_00270.wav,nine two five,theo,3,1.46,fe se,False,0.7692307692307693
+val/val_00271.wav,one zero eight five,george,4,2.576,fe se oe fe,False,0.5789473684210527
+val/val_00272.wav,two one,nicolas,2,1.09,s se,False,0.7142857142857143
+val/val_00273.wav,eight two eight six,theo,4,2.045,fe s se se,False,0.7894736842105263
+val/val_00274.wav,one zero two four,theo,4,2.089,fe se s oe,False,0.6470588235294118
+val/val_00275.wav,nine,nicolas,1,0.709,se,False,0.75
+val/val_00276.wav,six three,theo,2,1.027,s e,False,0.6666666666666666
+val/val_00277.wav,four seven six eight,yweweler,4,1.778,fe se s e,False,0.6
+val/val_00278.wav,five four eight,lucas,3,1.897,fe o e,False,0.6
+val/val_00279.wav,one eight eight seven,george,4,2.951,fe e s se,False,0.6666666666666666
+val/val_00280.wav,four four,yweweler,2,1.468,f e,False,0.7777777777777778
+val/val_00281.wav,eight four,yweweler,2,1.431,f e,False,0.9
+val/val_00282.wav,one nine nine six,theo,4,2.075,fe s se,False,0.7647058823529411
+val/val_00283.wav,seven two one five,theo,4,1.801,fe e,False,0.8333333333333334
+val/val_00284.wav,nine four,george,2,1.369,fe se,False,0.7777777777777778
+val/val_00285.wav,five four,george,2,1.405,f se,False,0.7777777777777778
+val/val_00286.wav,seven eight,jackson,2,1.351,s e,False,0.7272727272727273
+val/val_00287.wav,four one zero nine,theo,4,1.842,fe se oe se,False,0.6111111111111112
+val/val_00288.wav,one,george,1,0.827,fe,False,0.6666666666666666
+val/val_00289.wav,six four,lucas,2,1.077,fe se,False,0.875
+val/val_00290.wav,three three nine,jackson,3,2.234,fe se e,False,0.6875
+val/val_00291.wav,six,nicolas,1,0.457,s,False,0.6666666666666666
+val/val_00292.wav,five,lucas,1,0.661,se,False,0.75
+val/val_00293.wav,three five,lucas,2,1.253,f e,False,0.8
+val/val_00294.wav,eight seven,yweweler,2,1.25,f e,False,0.8181818181818182
+val/val_00295.wav,two five,yweweler,2,1.311,f e,False,0.75
+val/val_00296.wav,four,jackson,1,0.782,se,False,1.0
+val/val_00297.wav,three one zero five,lucas,4,2.374,f e e,False,0.7894736842105263
+val/val_00298.wav,four two seven,jackson,3,1.965,fe se e,False,0.6428571428571429
+val/val_00299.wav,nine eight,jackson,2,1.394,fe se,False,0.8

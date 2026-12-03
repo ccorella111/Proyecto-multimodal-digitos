@@ -1,0 +1,21 @@
+# Entorno virtual de Python (cada quien crea el suyo con requirements.txt)
+.venv/
+
+# Datos: se descargan y preparan con los notebooks o run_all.py.
+# Incluye el video propio (data/video), que no se publica.
+data/
+
+# Archivos temporales de Python y Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Registros locales de la app
+results/app_latency_log.csv
+results/webcam_fps.csv
+results/webcam_*.mp4
+
+# Sistema operativo y editores
+.DS_Store
+Thumbs.db
+.vscode/
